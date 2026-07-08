@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — CareerStack{% endblock %}
+{% block content %}
+
+<section class="placeholder-section">
+  <p class="eyebrow">Dashboard</p>
+  <h1>Welcome, {{ user.name.split(' ')[0] }}.</h1>
+  <p class="hero-sub">
+    This is a placeholder — your resume score, ATS breakdown, interview
+    history and charts land here in the next build step.
+  </p>
+  <a href="{{ url_for('main.index') }}" class="btn btn-outline">Back to home</a>
+</section>
+
+{% endblock %}
